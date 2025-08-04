@@ -4,7 +4,7 @@ const CustomProgram = () => {
   const array = [
     { name: 'half', calc: (number) => number / 2 },
     { name: 'double', calc: (number) => number * 2 },
-    { name: 'increment', calc: (number) => number + 1 },
+    { name: 'increment', calc: (number) => Number(number) + 1 },
     { name: 'decrement', calc: (number) => number - 1 },
   ]
 
